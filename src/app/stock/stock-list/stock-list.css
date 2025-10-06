@@ -1,0 +1,9 @@
+.stocks {
+  display: flex;           /* hiển thị theo hàng ngang */
+  flex-wrap: wrap;         /* tự xuống dòng nếu tràn */
+  gap: 10px;               /* khoảng cách giữa các item */
+}
+
+app-stock-item {
+  flex: 0 0 250px;
+}

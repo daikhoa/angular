@@ -1,0 +1,7 @@
+<main>
+    <app-stock-list #stockList></app-stock-list>
+
+    <app-create-stock (stockCreated)="stockList.addStock($event)"></app-create-stock>
+
+</main>
+<!-- <router-outlet /> -->

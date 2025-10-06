@@ -1,0 +1,45 @@
+input, select{
+      display: block;
+  margin-bottom: 10px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.374);
+  border-radius: 4px;
+}
+/* Tên cổ phiếu: hợp lệ / không hợp lệ */
+.valid {
+  background-color: rgb(55, 218, 136); /* xanh */
+}
+.invalid {
+  background-color: pink; /* hồng */
+}
+
+/* Mã cổ phiếu: chưa nhập / đã nhập */
+.default {
+  background-color: white; /* trắng */
+}
+.changed {
+  background-color: rgb(255, 192, 212); /* hồng */
+}
+
+/* Giá cổ phiếu: chưa tương tác / đã rời khỏi */
+.green {
+  background-color: rgb(96, 218, 169); /* xanh */
+}
+.pink {
+  background-color: pink; /* hồng */
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid rgba(255, 255, 255, 0.432);
+  padding: 6px;
+  text-align: left;
+}
+
+th {
+  background-color: rgba(255, 255, 255, 0.281);
+}

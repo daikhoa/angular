@@ -1,0 +1,58 @@
+
+<form [formGroup]="stockForm" (ngSubmit)="createStock()">
+   <p>The following element changes from green to red when it is invalid</p>
+  <input type="text" 
+         formControlName="name"
+         
+         [ngClass]="{
+           'valid': name?.valid, 
+           'invalid': name?.invalid && name?.touched
+         }"
+         placeholder="Stock name">
+
+  <p>The following element changes from green to red when it has been modified</p>
+  <input type="text"
+         formControlName="code"
+         [ngClass]="{                
+           'default': !code?.dirty,  
+           'changed': code?.dirty
+         }"
+         placeholder="Stock code">
+
+  <p>The following element changes from green to red when it is visited by the user</p>  
+  <input type="number"
+         formControlName="price"
+         [ngClass]="{
+           'green': !price?.touched,
+           'pink': price?.touched
+         }"
+         placeholder="Stock price">
+
+  <select formControlName="exchange">
+    <option value="Binance">Binance</option>
+    <option value="OKX">OKX</option>
+    <option value="Bitget">Bitget</option>
+    <option value="MEXC">MEXC</option>
+  </select>
+
+  <div>
+    <input type="checkbox" formControlName="confirm">
+    I confirm that the information provided above is accurate!
+  </div>
+
+  <button type="submit" [disabled]="stockForm.invalid">Create</button>
+</form>
+
+<hr>
+
+<!-- <div *ngIf="stocks.length > 0">
+  <h3>Stock List</h3>
+  <div *ngFor="let s of stocks" class="stocks-block">
+    <p>Stock Name is {{s.name}}</p>
+    <p>Code: {{s.code}}</p>
+    <p>Price: {{s.price}}</p>
+    <p>Previous: {{s.previousPrice}}</p>
+    <p>Exchange: {{s.exchange}}</p>
+    <p>Favorite: {{s.favorite}}</p>
+  </div>
+</div> -->
